@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Geviru Samarasinghe — Computer Science with Artificial Intelligence undergraduate. Explore skills, projects and qualifications.">
+  <meta name="theme-color" content="#031019">
+  <title>Geviru Samarasinghe | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="icons.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="neural-background.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#home" aria-label="Home">GS<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav id="nav-links" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <canvas id="neural-background" aria-hidden="true"></canvas>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-art"><img src="assets/hero.webp" alt="Geviru Samarasinghe in a black suit, with cyan digital particles" fetchpriority="high"></div>
+      <canvas class="hero-particles" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 id="hero-title">Geviru<br>Samarasinghe</h1>
+        <h2>Computer Science<br>&amp; Artificial Intelligence</h2>
+        <p class="hero-tagline">Exploring AI. Building software. Creating possibilities.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">→</span></a><a class="button secondary" id="cv-link" aria-disabled="true" href="#">Download CV <span aria-hidden="true">↓</span></a></div>
+        <p class="status" id="cv-status" aria-live="polite"></p>
+        <div class="hero-socials" id="hero-socials" role="group" aria-label="Social profiles"></div>
+      </div>
+    </section>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="about-title">About <span>Me.</span></h2>
+        <div class="about-grid">
+          <div class="about-copy reveal"><h3>Hello! I'm <span>Geviru Samarasinghe.</span></h3>
+          <p>I'm a Computer Science with Artificial Intelligence undergraduate at NIBM, passionate about technology and creating innovative digital solutions.</p>
+          <p>My interests include artificial intelligence, data analysis, image processing and web technologies. I enjoy applying my knowledge to solve real-world problems while continuously improving my technical skills.</p>
+          <a class="button primary" href="#projects">Explore My Projects <span aria-hidden="true">→</span></a></div>
+          <article class="education glass reveal"><div class="line-icon" data-icon="graduation-cap"></div><p class="eyebrow">My education</p><h3>Computer Science with Artificial Intelligence</h3><p>National Institute of Business Management (NIBM)</p><p class="studying"><span></span> Currently Studying</p></article>
+        </div>
+        <h3 class="areas-heading reveal">Areas I'm Exploring<span>.</span></h3>
+        <div class="interests reveal" id="interests"></div>
+      </div>
+    </section>
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="skills-title">My <span>Skills.</span></h2>
+        <p class="section-subtitle reveal">Explore the technologies I work with.</p>
+        <div class="neural-stage" id="neural-stage">
+          <svg class="neural-links" viewBox="0 0 1000 430" preserveAspectRatio="none" aria-hidden="true"><g class="link-base"><path d="M290 72 C350 72 370 115 447 140"/><path d="M290 215 C365 215 392 205 449 205"/><path d="M290 358 C365 358 386 306 447 277"/><path d="M710 72 C650 72 630 115 553 140"/><path d="M710 215 C635 215 608 205 551 205"/><path d="M710 358 C635 358 614 306 553 277"/></g><g class="link-pulses"><path data-path="0" d="M447 140 C370 115 350 72 290 72"/><path data-path="1" d="M449 205 C392 205 365 215 290 215"/><path data-path="2" d="M447 277 C386 306 365 358 290 358"/><path data-path="3" d="M553 140 C630 115 650 72 710 72"/><path data-path="4" d="M551 205 C608 205 635 215 710 215"/><path data-path="5" d="M553 277 C614 306 635 358 710 358"/></g></svg>
+          <div class="skill-stack" id="skill-left"></div>
+          <div class="brain-core"><div class="brain-glow"></div><img src="assets/neural-brain.webp" alt="Detailed glowing holographic blue brain" loading="lazy"><div class="brain-floor"></div><canvas class="brain-particles" aria-hidden="true"></canvas></div>
+          <div class="skill-stack" id="skill-right"></div>
+        </div>
+      </div>
+    </section>
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container"><h2 class="section-title reveal" id="projects-title">Featured <span>Projects.</span></h2><p class="section-subtitle reveal">Explore my work in AI, software and data.</p><div id="project-filters" class="filters" aria-label="Project categories"></div><div id="project-grid" class="project-grid"></div></div>
+    </section>
+    <section class="section certificates" id="certificates" aria-labelledby="cert-title">
+      <div class="container"><h2 class="section-title reveal" id="cert-title">My <span>Achievements.</span></h2><p class="section-subtitle reveal">Academic and professional milestones.</p><div class="hologram-stage" id="hologram-stage"><div class="holo-grid"></div><div class="holo-beam"></div><div class="projector"></div><div id="certificate-cards"></div></div><div class="cert-nav"><button class="circle-button" id="cert-prev" type="button" aria-label="Previous certificate">‹</button><div id="cert-dots" class="cert-dots" aria-label="Certificates"></div><button class="circle-button" id="cert-next" type="button" aria-label="Next certificate">›</button></div><div class="cert-meta"><h3 id="cert-name"></h3><p id="cert-issuer"></p><div class="cert-actions"><button class="button primary" id="cert-view">View certificate</button><a class="button secondary" id="cert-download" download aria-disabled="true">Download ↓</a></div></div></div>
+    </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container"><h2 class="section-title reveal" id="contact-title">Let's <span>Connect.</span></h2><p class="section-subtitle reveal">Open to opportunities, collaborations and conversations about technology.</p><div class="portal-visual"><canvas id="portal-canvas" aria-label="Rotating holographic neural sphere" role="img"></canvas></div><div id="contact-cards" class="contact-grid"></div><p class="status centered" id="contact-status" aria-live="polite"></p></div>
+    </section>
+  </main>
+  <footer><div class="container footer-row"><p>© <span id="year">2026</span> Geviru Samarasinghe</p><a href="#home">Back to top ↑</a></div></footer>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button class="circle-button" id="dialog-close" aria-label="Close preview">×</button></div><div id="dialog-body"></div></dialog>
+</body>
+</html>
